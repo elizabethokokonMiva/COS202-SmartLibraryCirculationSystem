@@ -1,0 +1,25 @@
+package model;
+
+public class Member {
+
+    private final String memberId;
+    private final String name;
+
+    public Member(String memberId, String name) {
+        this.memberId = memberId;
+        this.name = name;
+    }
+
+    public String getMemberId() {
+        return memberId;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void displayMember() {
+        System.out.println("Member ID: " + memberId);
+        System.out.println("Name: " + name);
+    }
+}

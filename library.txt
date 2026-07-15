@@ -1,0 +1,4 @@
+Java Programming,James Gosling,2024,9780134685991
+Python Fundamentals,Guido van Rossum,2023,9781492051367
+Data Structures,Mark Allen Weiss,2025,9780132847377
+Java,John,2026,12345

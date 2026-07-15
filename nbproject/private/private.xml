@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/model/Borrowable.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/model/LibraryItem.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/model/Book.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/model/Magazine.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/model/Journal.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/model/Member.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/controller/LibraryManager.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/model/LibraryDatabase.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/model/UserAccount.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/controller/SearchEngine.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/controller/BorrowController.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/utils/IDGenerator.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/utils/FileHandler.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/gui/MainWindow.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/gui/BorrowPanel.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/gui/AdminPanel.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/Main.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/controller/ReservationQueue.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/controller/UndoManager.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/controller/SortingManager.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Smart%20Library%20Circulation%20System%20(COS%20202)/src/controller/ReportsManager.java</file>
+        </group>
+    </open-files>
+</project-private>
